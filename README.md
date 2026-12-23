@@ -10,6 +10,7 @@ Working mainly in Java, along with Go, Python and TypeScript.
 #### Contributed to
 
 <table>
+<tr><td width="150"><a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3Aquanuw"><kbd>OpenSandbox</kbd></a></td><td width="690">Secure sandbox runtime for AI agents</td></tr>
 <tr><td width="150"><a href="https://github.com/cockroachdb/cockroach/pulls?q=is%3Apr+is%3Amerged+author%3Aquanuw"><kbd>CockroachDB</kbd></a></td><td width="690">Distributed SQL database built for the cloud</td></tr>
 <tr><td width="150"><a href="https://github.com/superdesigndev/treg/pulls?q=is%3Apr+is%3Amerged+author%3Aquanuw"><kbd>Treg</kbd></a></td><td width="690">One API that gives AI agents access to thousands of tools</td></tr>
 <tr><td width="150"><a href="https://github.com/microsoft/nutter/pulls?q=is%3Apr+is%3Amerged+author%3Aquanuw"><kbd>Nutter</kbd></a></td><td width="690">Testing framework for Databricks notebooks</td></tr>
