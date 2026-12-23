@@ -1,0 +1,28 @@
+name: Update activity grid
+
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Draw the grid
+        run: python3 .github/scripts/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save it if anything changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update activity grid"
+          git pull --rebase
+          git push
