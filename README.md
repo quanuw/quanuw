@@ -15,3 +15,12 @@ Working mainly in Java, along with Go, Python and TypeScript.
 <tr><td width="150"><a href="https://github.com/microsoft/nutter/pulls?q=is%3Apr+is%3Amerged+author%3Aquanuw"><kbd>Nutter</kbd></a></td><td width="690">Testing framework for Databricks notebooks</td></tr>
 <tr><td width="150"><a href="https://github.com/matheusmosca/walrus/pulls?q=is%3Apr+is%3Amerged+author%3Aquanuw"><kbd>Walrus</kbd></a></td><td width="690">Real-time event streaming platform built on gRPC</td></tr>
 </table>
+
+#### Activity
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quanuw/quanuw/main/assets/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/quanuw/quanuw/main/assets/activity-light.svg" width="100%" alt="Grayscale grid of GitHub contributions over the past year">
+</picture>
+</p>
